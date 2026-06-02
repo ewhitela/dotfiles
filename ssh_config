@@ -1,0 +1,4 @@
+Host workstation
+	HostName localhost
+	User ra
+	IdentityFile ~/.ssh/id_ed25519
